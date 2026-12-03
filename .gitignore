@@ -1,0 +1,39 @@
+# Credenciales, secretos y configuraciones locales
+.env
+.env.*
+!.env.example
+config.json
+!config.json.example
+*credenciales*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Compilaciones y ejecutables (PyInstaller)
+build/
+dist/
+*.exe
+
+# Datos operativos (Excel)
+*.xlsx
+*.xls
+*.csv
+
+# Logs y temporales
+logs/
+*.log
+*.tmp
+
+# IDE y SO
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
